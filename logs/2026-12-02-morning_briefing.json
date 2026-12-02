@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "type": "morning_briefing",
+  "status": "success",
+  "summary": "12-02 早报全流程成功：伦敦金失守 3600 至 3580.71（−0.71%）、Au9999 补跌至 768.50（−1.47%）、中间价 6.7079 贬 10 点，邮件与推送均完成；延迟约 25 分钟（09:25 生成，标称 09:00）。",
+  "timestamp": "09:25 CST",
+  "steps": [
+    {
+      "num": 1,
+      "name": "获取数据",
+      "status": "success",
+      "duration_ms": 91000,
+      "result": "伦敦金 3580.71（−0.71%，昨收 3606.41、今开 3609.39、高 3610.46、低 3576.00）；Au9999 768.50（−1.47%，基准 779.99、今开 784.00、高 787.70、低 767.01）；黄金 T+D 767.76；中间价 6.7079（调贬 10 基点，金十数据＋陆家嘴早餐双源一致）；在岸即期夜盘 6.6632；COMEX 12 月期金 3600.40（−1.03%）、白银 43.04；WTI 1 月 86.41（+4.87%）、布伦特 2 月 94.79（+4.81%）；DXY 104.719（+0.32%）、10Y 5.0541%（+10.06bp）、2Y 4.8347%（+7.71bp）。新闻 7 条均带原文 url。",
+      "source": "新浪实时接口 hf_XAU/gds_AU9999/gds_AUTD ＋ WebSearch 交叉验证（金十数据、腾讯新闻/FX168、陆家嘴财经早餐、华尔街见闻早餐、金价查询网、中金在线）；neodata-financial-search 未调用（query.py 硬依赖 requests，本机 pip 索引不可用，见 BUG-033），不假装调用"
+    },
+    {
+      "num": 2,
+      "name": "生成早报JSON",
+      "status": "success",
+      "duration_ms": 290000,
+      "result": "已写入 daily/2026-12-02.json（check_briefing.py 0 error、pairs 9、advice 194 字）"
+    },
+    {
+      "num": 3,
+      "name": "更新manifest",
+      "status": "success",
+      "duration_ms": 8000,
+      "result": "已追加记录到 manifest.json 头部（2026-12-02 周三），briefings 共 100 条"
+    },
+    {
+      "num": 4,
+      "name": "Git推送",
+      "status": "success",
+      "duration_ms": 25000,
+      "result": "commit 0f8081e（每日早报 2026-12-02）＋ 0b35f35（修正生成时间与加息口径表述）均已推送；git ls-remote 与 rev-parse 一致（走 443 备用 SSH 通道）"
+    },
+    {
+      "num": 5,
+      "name": "发送邮件",
+      "status": "success",
+      "duration_ms": 105000,
+      "result": "已发送至 2132049351@qq.com，sent 回读 created_at 2026-12-02T01:26:50Z（09:26:50 CST）",
+      "outputs": [
+        {
+          "label": "邮件内容",
+          "body": "<!DOCTYPE html>\n<html lang=\"zh-CN\"><body style=\"margin:0;padding:0;background:#f5f6f8\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f5f6f8;padding:18px 0\">\n    <tr><td align=\"center\">\n      <table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#ffffff;border:1px solid #e5e8ee;border-radius:8px\">\n        <tr><td style=\"padding:22px 26px 14px 26px;border-bottom:1px solid #eceff3\">\n          <div style=\"font-size:19px;font-weight:700;color:#1f2328;line-height:1.5\">今日金价早报 · 2026 年 12 月 2 日 周三</div>\n          <div style=\"margin-top:6px;font-size:12px;color:#6b7280;line-height:1.6\">生成于 09:25 CST（计划 09:00，延迟约 25 分钟）｜伦敦金亚市盘中读数 3580.7 美元/盎司</div>\n        </td></tr>\n        <tr><td style=\"padding:16px 26px 6px 26px\">\n          <div style=\"font-size:13px;font-weight:700;color:#1f2328;margin-bottom:8px\">一、金价快照</div>\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n          <tr><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:14px\">招行积存金买入价</td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:15px;font-weight:700;text-align:right\">772.2<span style=\"font-size:11px;color:#6b7280;font-weight:400\"> ¥/克</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1e8449;font-size:13px;text-align:right;white-space:nowrap\">▼ -0.71%</td></tr>\n          <tr><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:14px\">上海金 AU9999</td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:15px;font-weight:700;text-align:right\">768.5<span style=\"font-size:11px;color:#6b7280;font-weight:400\"> ¥/克</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1e8449;font-size:13px;text-align:right;white-space:nowrap\">▼ -1.47%</td></tr>\n          <tr><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:14px\">美元汇率</td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:15px;font-weight:700;text-align:right\">6.71<span style=\"font-size:11px;color:#6b7280;font-weight:400\"> USD/CNY</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#c0392b;font-size:13px;text-align:right;white-space:nowrap\">▲ +0.01%</td></tr>\n          <tr><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:14px\">伦敦金 XAUUSD</td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1f2328;font-size:15px;font-weight:700;text-align:right\">3580.71<span style=\"font-size:11px;color:#6b7280;font-weight:400\"> $/盎司</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #eceff3;color:#1e8449;font-size:13px;text-align:right;white-space:nowrap\">▼ -0.71%</td></tr>\n          </table>\n          <p style=\"margin:10px 0 0 0;font-size:12px;color:#6b7280;line-height:1.7\">积存金为估算值（伦敦金 3580.71 × 中间价 6.7079 ÷ 31.1035 = 772.2 元/克），实际以银行挂牌为准。与昨日早报的 780.3 元/克相比账面跌 1.03%，但其中约 2.7 元是上期用了盘中快照（3618.79）、真实收盘为 3606.41 造成的虚高，扣掉后真实跌幅约 0.70%。</p>\n        </td></tr>\n        <tr><td style=\"padding:14px 26px 6px 26px\">\n          <div style=\"font-size:13px;font-weight:700;color:#1f2328;margin-bottom:10px\">二、昨夜今晨大事</div>\n        <p style=\"margin:0 0 6px 0;font-size:14px;font-weight:700;color:#1f2328;line-height:1.55\"><span style=\"display:inline-block;padding:1px 6px;margin-right:6px;border-radius:3px;background:#f1f5f9;color:#475569;font-size:11px;font-weight:400\">加息定价</span>12 月加息 25bp 概率 90.9%，50bp 押注一周内从 2.4% 窜到 9.1%</p>\n        <p style=\"margin:0 0 16px 0;font-size:13px;color:#374151;line-height:1.75\">JOLTS 职位空缺大超预期 + ISM 制造业连扩 11 个月 → 就业和工厂都没垮，美联储没理由松手 → 期货市场把 12 月 8-9 日加息的概率打到 90.9% → 更狠的是 50bp 的押注从 2.4% 涨到 9.1%，意思是「有人开始赌美联储下重手」 → 加息预期越硬，美元和美债收益率越高，持有不生息的黄金就越贵 → 金价被压。</p>\n        <p style=\"margin:0 0 6px 0;font-size:14px;font-weight:700;color:#1f2328;line-height:1.55\"><span style=\"display:inline-block;padding:1px 6px;margin-right:6px;border-radius:3px;background:#f1f5f9;color:#475569;font-size:11px;font-weight:400\">美国数据</span>10 月职位空缺 773.9 万创 2024 年 5 月以来新高，ISM 制造业 55.4 连扩 11 个月</p>\n        <p style=\"margin:0 0 16px 0;font-size:13px;color:#374151;line-height:1.75\">职位空缺预期只有 745 万，实际 773.9 万，前值还从 752.3 万上修到 752.5 万 → 岗位比人多，企业还在抢人 → 工资难降、服务通胀难降 → 美联储不敢提前转向；ISM 制造业 55.4 虽略低于前值 55.5，但新订单 56.9、就业 54.2 双双走强，只有支付价格从 75.2 降到 70.2 算个好消息 → 结论是「增长韧、通胀缓降」，这种组合对黄金最不友好：既没有衰退避险买盘，又要忍受高利率。</p>\n        <p style=\"margin:0 0 6px 0;font-size:14px;font-weight:700;color:#1f2328;line-height:1.55\"><span style=\"display:inline-block;padding:1px 6px;margin-right:6px;border-radius:3px;background:#f1f5f9;color:#475569;font-size:11px;font-weight:400\">地缘／油价</span>霍尔木兹三艘油轮触雷起火，WTI 单日 +4.87% 到 86.41 美元</p>\n        <p style=\"margin:0 0 16px 0;font-size:13px;color:#374151;line-height:1.75\">霍尔木兹海峡三艘油轮触雷起火 + 伊朗表态「若我无法出口原油，其他国家也不应出口」+ 利比亚管道与生产设施关闭 + API 库存降幅超预期 → 供应端三重收缩 → WTI 1 月合约 +4.87% 报 86.41、布伦特 2 月 +4.81% 报 94.79 → 油价推高通胀预期 → 美联储更不敢松 → 黄金的「避险买盘」被「加息买盘」压过去了，所以打仗反而跌。这是本轮行情最容易看错的一环：地缘利好要先过「通胀→利率」这道闸。</p>\n        <p style=\"margin:0 0 6px 0;font-size:14px;font-weight:700;color:#1f2328;line-height:1.55\"><span style=\"display:inline-block;padding:1px 6px;margin-right:6px;border-radius:3px;background:#f1f5f9;color:#475569;font-size:11px;font-weight:400\">美元美债</span>10 年期美债收益率破 5.05%（+10bp），美元指数 104.72 逼近 20 个月高位</p>\n        <p style=\"margin:0 0 16px 0;font-size:13px;color:#374151;line-height:1.75\">美债被新一轮抛售 → 10 年期收益率涨 10.06bp 到 5.0541%、2 年期涨 7.71bp 到 4.8347% → 美元指数同步涨 0.32% 到 104.719，站上 20 个月高位附近 → 黄金是零息资产，美债给 5% 的无风险收益，拿着黄金等于每天倒贴利息 → 这就是「机会成本」：不是黄金变差了，是隔壁的存款变香了。对国内投资者的额外影响：美元强 → 人民币承压 → 中间价贬 10 点 → 内外盘跌幅出现差异。</p>\n        <p style=\"margin:0 0 6px 0;font-size:14px;font-weight:700;color:#1f2328;line-height:1.55\"><span style=\"display:inline-block;padding:1px 6px;margin-right:6px;border-radius:3px;background:#f1f5f9;color:#475569;font-size:11px;font-weight:400\">今日前瞻</span>今晚 21:15 ADP、23:00 ISM 服务业，周五 11 月非农才是总开关</p>\n        <p style=\"margin:0 0 16px 0;font-size:13px;color:#374151;line-height:1.75\">周三 21:15 公布 11 月 ADP 私营就业、23:00 公布 ISM 服务业 PMI → 这两项是周五非农的「预演」 → 如果继续超预期，加息 50bp 的押注会从 9.1% 继续往上爬 → 金价可能直接去试 3500；如果意外转弱，才有「利空出尽」的反弹 → 所以今天日内别重仓，等 21:15 之后的方向再动手。</p>\n        </td></tr>\n        <tr><td style=\"padding:6px 26px 6px 26px\">\n          <div style=\"font-size:13px;font-weight:700;color:#1f2328;margin-bottom:8px\">三、趋势判断（当前建议：观望）</div>\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fafbfc;border:1px solid #eef1f5;border-radius:6px\">\n          <tr><td style=\"padding:6px 10px;font-size:13px;color:#6b7280;white-space:nowrap;vertical-align:top\">短期</td><td style=\"padding:6px 10px;font-size:13px;color:#1f2328;line-height:1.7\">今晨失守 3600、最低 3576 刷本轮新低，日线在 5/10/20/50 日均线下方，空头排列没变；但 RSI 已从超卖回到 40 附近、MACD 绿柱收窄，抛压在衰减。3580 是旷世点金给的第一支撑，破位下看 3500；上方 3610（今高）是第一道盖板，3660-3680 才是真压力。定性：跌势未止、但也接近「跌不动」的区域，属于磨底而非崩塌。</td></tr>\n          <tr><td style=\"padding:6px 10px;font-size:13px;color:#6b7280;white-space:nowrap;vertical-align:top\">中期</td><td style=\"padding:6px 10px;font-size:13px;color:#1f2328;line-height:1.7\">12 月加息 25bp 已定价 90.9%，基本打满；真正的变量是周五 11 月非农和 12 月 8-9 日议息。议息落地前金价大概率在 3480-3690 之间反复，50bp 押注从 2.4% 升到 9.1% 是新增的下行风险。「利空出尽」那一刻才是中期分水岭，在那之前站上 3690 都只算反弹。</td></tr>\n          <tr><td style=\"padding:6px 10px;font-size:13px;color:#6b7280;white-space:nowrap;vertical-align:top\">长期</td><td style=\"padding:6px 10px;font-size:13px;color:#1f2328;line-height:1.7\">长期锚没坏：央行购金、去美元化、美国财政赤字这三条线都还在。但机构在往下修预期——瑞银把 2026 年末目标从 4500 砍到 4250、2027 年均价砍到 4600，同时维持 2027 年底 5000 不变。含义是方向仍在、路径变长。现在的分歧不是「涨不涨」，而是「什么时候涨」，所以别用长线逻辑给短线仓位找理由。</td></tr>\n          </table>\n        </td></tr>\n        <tr><td style=\"padding:14px 26px 6px 26px\">\n          <div style=\"font-size:13px;font-weight:700;color:#1f2328;margin-bottom:8px\">四、买卖时机</div>\n          <p style=\"margin:0 0 8px 0;font-size:13px;color:#1f2328;line-height:1.75\"><span style=\"color:#1e8449;font-weight:700\">买入</span>　别在 3580 追。第一笔等回踩 3560-3570 美元/盎司（约 768-770 元/克）——这是今日低点 3576.00 下方的二次探底位，也是旷世点金给的技术止损位（3560 下方），在这儿下一笔、分两次买；第二笔留给 3500-3520 美元/盎司（约 755-759 元/克），那是整数关 + 空头目标位共振处。如果 3480 也破了，说明 11-25 那个 3426.64 的低点要再测一次，先停手别接刀。银行挂盘 09:00 后才跟盘，早上先看国际盘再下单。</p>\n          <p style=\"margin:0 0 4px 0;font-size:12px;color:#6b7280;line-height:1.7\">参考价位：3560-3570 美元/盎司（约 768-770 元/克）、3500-3520 美元/盎司（约 755-759 元/克）</p>\n          <p style=\"margin:0 0 12px 0;font-size:12px;color:#6b7280;line-height:1.7\">理由：3576 是今天砸出来的低点，3570 下方才是「跌穿了又收回来」的确认位；3500 是整数心理关加机构目标位，两档之间分批比一次满仓安全。</p>\n          <p style=\"margin:0 0 8px 0;font-size:13px;color:#1f2328;line-height:1.75\"><span style=\"color:#c0392b;font-weight:700\">卖出</span>　手里有货的：这波从 3700 摔到 3576，反弹的力气一次比一次弱。冲到 3660-3680 美元/盎司（约 789-794 元/克）分批止盈——3660 是旷世点金给的压力区下沿，3680 上方压着 12-01 日内高点 3677.20 的套牢盘，两道叠加卖压最实。另外给个纪律：反弹连 3620 都站不上，说明多头连反弹都组织不起来，先减一半再说。若跌破 3500，已经被套的别死扛，先砍到三成以下等非农。</p>\n          <p style=\"margin:0 0 4px 0;font-size:12px;color:#6b7280;line-height:1.7\">参考价位：3660-3680 美元/盎司（约 789-794 元/克）</p>\n          <p style=\"margin:0 0 12px 0;font-size:12px;color:#6b7280;line-height:1.7\">理由：3660 是机构标注的压力区起点，3680 上方是 12-01 高点 3677.20 的套牢带；加息预期没转向之前，反弹到压力区就是减仓窗口而不是加仓窗口。</p>\n          <p style=\"margin:0;padding:10px 12px;background:#fff8f0;border-left:3px solid #f0b27a;font-size:12px;color:#8a5a2b;line-height:1.7\">以上价位是基于技术面与当前加息定价的参考，不构成投资建议；周五非农和 12 月议息会重定价，事件前轻仓、事件后看清方向再动。</p>\n        </td></tr>\n        <tr><td style=\"padding:14px 26px 6px 26px\">\n          <div style=\"font-size:13px;font-weight:700;color:#1f2328;margin-bottom:8px\">五、今日学一招：职位空缺多了 20 万个，金价为什么就跌了 20 美元？</div>\n          <div style=\"font-size:13px;color:#374151;line-height:1.8\"><ol><li>JOLTS 职位空缺统计的是「企业挂出来还没招到人的岗位数」，它涨说明企业还在抢人——岗位比求职者多，工资就难降，工资不降服务价格就难降，通胀就黏在脖子上。</li><li>通胀黏住 → 美联储不敢降息甚至要继续加息 → 期货市场把 12 月加息做成了 100% 定价（25bp 90.9% 加 50bp 9.1%），连「加 50bp」这一档一周内都从 2.4% 涨到 9.1% → 美元和美债收益率跟着涨，10 年期破 5.05%，无风险收益 5% 摆在那儿，拿着不生息的黄金等于每天亏利息。</li><li>所以这条链是「职位空缺↑ → 工资黏 → 通胀黏 → 加息近 → 美元/美债收益率↑ → 黄金↓」，中间一环都不能跳。看懂这条链，你就明白为什么中东在打仗、油轮在烧，金价却在跌——市场这半年定价的是利率，不是恐惧。</li></ol></div>\n        </td></tr>\n        <tr><td style=\"padding:16px 26px 22px 26px;border-top:1px solid #eceff3\">\n          <p style=\"margin:0 0 6px 0;font-size:12px;color:#6b7280;line-height:1.7\">完整版（含 30 日走势图、知识点、买卖计划）：<a href=\"https://jerry-166.github.io/gold-price-briefing/\" style=\"color:#2563eb;text-decoration:none\">jerry-166.github.io/gold-price-briefing</a></p>\n          <p style=\"margin:0;font-size:11px;color:#9aa3af;line-height:1.7\">数据来源：新浪财经 hf_XAU、上海黄金交易所、中国外汇交易中心、金十数据、腾讯新闻（FX168／陆家嘴财经早餐／华尔街见闻早餐）、金价查询网、中金在线。本邮件仅供信息参考，不构成投资建议。</p>\n        </td></tr>\n      </table>\n    </td></tr>\n  </table>\n</body></html>\n"
+        }
+      ]
+    }
+  ],
+  "summary_stats": {
+    "total_steps": 5,
+    "success_steps": 5,
+    "failed_steps": 0,
+    "total_duration_ms": 519000,
+    "email_sent": true,
+    "git_pushed": true
+  },
+  "notes": [
+    "触发时刻 09:21（会话内首次 date 实测 09:21:09），生成完成 09:25，标称 09:00 → 延迟约 25 分钟；近 8 期最低延迟（前值 112 分钟），<360 分钟，按 BUG-003 建议 ⑬ 不标延迟交付。",
+    "11-28（周六）、11-29（周日）为周末不计；11-30（周一）仍为 1 个交易日零产出，12-01、12-02 连续两期正常 → 连续零产出交易日数归 0，未达 BUG-012 复合判据。",
+    "图表常规日更：丢 1（11-02）补 1（12-02），labels 11-03…12-02，events 索引整体 −1 后新增 1 条。",
+    "「昨晨快照 vs 真实收盘」第 8 次修法：12-01 早报 hero 780.3 用的是 10:49 快照 3618.79，真实收盘 3606.41 → 折算应为 777.7，虚高 2.7 元/克；chart 12-01 点已回填 3606.41，hero note 与 prices/source、chart/source 各写一句修正说明。",
+    "口径自查发现并修正一处自伤：teach 初稿写「加息概率从 88% 打到 90.9%」，而 12-01 早报的 98.9% 与今日 FX168 的 90.9% 来自不同报价口径（前者含 50bp），不可直接对比；已改为「12 月加息做成 100% 定价（25bp 90.9% + 50bp 9.1%）」，避免与昨日自家数字打架。",
+    "本机 754-759 误写：3500 美元按 6.7079 折算实为 754.8 元/克，check 的配对复算（容差 0.6）拦下，已改 755-759；Bash 侧 sed 仅替换数字串、无换行风险，但后续补丁仍优先用 Edit。",
+    "邮件 HTML：10718 字符／63 行／maxline 469（未触发折行），width 属性 3 处、字面双百分号 0 处、CSS width:100% 0 处。",
+    "qq-mail 一次命中（ToolSearch 精确名）、skip_confirmation 直发 queued:true，BUG-006 记「正常」；单日成功不构成修复证据。"
+  ],
+  "buglog_verification": {}
+}
