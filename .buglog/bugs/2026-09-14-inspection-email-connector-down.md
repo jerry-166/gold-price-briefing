@@ -263,3 +263,19 @@ reported_at: 2026-09-14T22:05:00
   `DeferExecuteTool` 携 `skip_confirmation: true` 首次调用即 `queued: true`，未出现 42801 确认链路。
 - `ListMessages(dir=sent)` 回读 `created_at` 2026-11-26T02:52:57Z（10:52:57 CST），主题与 snippet 头部一致。
 - 形态序列：正常(11-24)→未注册(11-25)→**正常(11-26)**，隔日抖动第 4 次出现，不构成修复证据，severity 维持 major。
+
+## 2026-12-03（周四）
+
+- **第 9 次复发，且是首次「连接器明示 unavailable ＋ 请求连接被 skipped ＋ 备用通道未开通」三重确认**：
+  1. 会话开头的 `connector-status` 直接标注 `qq-mail: unavailable`（此前多为 connected 但工具不索引）；
+  2. `ToolSearch` 用 `tool_names` 精确名请求 `mcp__qq-mail__SendMessage` 与 `ListMessages`，
+     返回的却是 `mcp__agent-mail__*` 两个工具 → 回落形态复现；
+  3. `workbuddy_request_mcp_connection(servers=["qq-mail"])` 返回 `outcome: skipped`
+     （无人值守时段无人点击连接卡片，与「reconnect 需人机交互」的旧结论一致）；
+  4. 退到 `agent-mail SendMessage` → 返回 **「Agent 邮箱尚未开通」＋ `{"status":"not_bound"}`**。
+     这是本 bug 历史上第一次拿到明确文案：不是 OAuth 过期，而是 **Agent Mail 从未开通**。
+- 结果：`email_sent: false`、整期 `status: partial`，底稿
+  `.workbuddy/outbox/mail-2026-12-03-morning_briefing.html`（12 556 字符／67 行／maxline 528）待人工补发。
+- **结论修正**：此前把 agent-mail 的 `not_bound` 一律解读为「OAuth 过期／绑定丢失」，
+  今天的报错文案表明它是「服务未开通」→ 对无人值守任务而言这条降级路径**永久不可用**，
+  除非用户主动开通 Agent 邮箱。因此「双通道冗余」实际不存在，`email_sent: false` 时应直接落 outbox。

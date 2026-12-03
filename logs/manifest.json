@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2026-12-03",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "12-03 早报：伦敦金反弹至 3671.52（+0.30%）、Au9999 补涨 786.20（+1.60%）、中间价 6.7052 调升 27 点，数据/JSON/manifest/推送四项完成；邮件双通道失效（qq-mail skipped ＋ agent-mail not_bound），底稿落 outbox 待人工补发。"
+    },
+    {
       "date": "2026-12-02",
       "type": "inspection_pm",
       "status": "partial",

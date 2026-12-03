@@ -58,5 +58,10 @@
     "count": 2,
     "last_error": "Found 2 matches of the string to replace, but replace_all is false. To replace all occurrences, set replace_all to true. To replace only one occurrence, please provide more context to uniquely identify the instance.\nString: 计数维持 Open 12 / Fixed 13 / Total 25。",
     "last_time": "2026-11-18T02:31:35.029Z"
+  },
+  "Write: File has not been read yet: D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\N-N-N.md.": {
+    "count": 1,
+    "last_error": "File has not been read yet: D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\2026-12-01.md. Read it first before writing to it.",
+    "last_time": "2026-12-01T14:03:22.559Z"
   }
 }
