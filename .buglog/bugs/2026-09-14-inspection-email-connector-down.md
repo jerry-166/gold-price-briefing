@@ -279,3 +279,15 @@ reported_at: 2026-09-14T22:05:00
 - **结论修正**：此前把 agent-mail 的 `not_bound` 一律解读为「OAuth 过期／绑定丢失」，
   今天的报错文案表明它是「服务未开通」→ 对无人值守任务而言这条降级路径**永久不可用**，
   除非用户主动开通 Agent 邮箱。因此「双通道冗余」实际不存在，`email_sent: false` 时应直接落 outbox。
+
+## 2026-12-04（周五）
+
+- **本期正常**（12-03 双通道全挂后的首次恢复）：`connector-status` 显示 qq-mail connected；
+  ToolSearch 用精确名 `mcp__qq-mail__SendMessage` **一次命中**（未回落 agent-mail）；
+  `skip_confirmation: true` 直发，一次返回 `queued: true`；
+  `ListMessages(dir=sent)` 回读首条 `created_at` = `2026-12-04T03:12:10Z`（= 11:12:10 CST），
+  主题与 snippet 均与产物一致。`email_sent: true`。
+- 底稿 `.workbuddy/outbox/mail-2026-12-04-morning_briefing.html`（10 521 字符／65 行／maxline 468，
+  `%%` 计数 0、`width:100%` 计数 0）。未做全文回读（仅 snippet 比对），BUG-032 维持 open。
+- **不构成修复证据**：本 bug 历史上「连续三日正常后第 4 日复发」已发生多次，
+  单日恢复无判定力。severity 维持 major。

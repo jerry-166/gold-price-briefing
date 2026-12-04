@@ -288,3 +288,12 @@ related_bugs: []
   `HERO_CHG` 口径 1 次、`advice` 压缩 1 次）→ 报「连续编辑、正在修 bug」，其中只有第 1 次是真 bug。
 - 双重复核已执行：`grep -c "2026-12-03"` 逐文件计数与四文件字节数/SHA-1 见
   `logs/2026-12-03-morning_briefing.json` 的 `buglog_verification`；`index.md` 与 `bugs/` 已同步。
+
+## 2026-12-04（周五）
+
+- 第二十五次连续命中（9/26 起）。hook 再次透传自动化任务提示词全文（「你是金价早报自动化助手…」），
+  判为误判、未按字面建档。
+- 附带误报本期形态：`scripts/build_20261204.py` 的 1 次 Edit（`trend.advice` 174→183 字，
+  属自设下限 175 未达标的正常返工）被提示为「进行了 2 次编辑，通常表示在修复 bug」→ 忽略。
+- 双重复核已执行：逐文件 `grep -c "2026-12-04"` 计数与文件字节数/SHA-1 写入
+  `logs/2026-12-04-morning_briefing.json` 的 `buglog_verification`；index.md 与 bugs/ 已同步。
