@@ -64,3 +64,13 @@ TypeError: not enough arguments for format string
 - 最小复现两例均已实测（见上），正反例对照确认触发条件就是字面百分号
 - 修复后：`python scripts/build_20261120.py` → `written daily/2026-11-20.json 28041 chars`；
   `python scripts/check_briefing.py daily/2026-11-20.json` → `errors: 0` / `OK`
+
+## 2026-12-06（周日）
+
+- **复发一次（第八代形态：从 build 脚本扩散到 log 脚本）**：`scripts/log_20261206.py`
+  用三引号长串后接 `% NOW` 的方式拼邮件纯文本正文，正文里同时含 `%s` 与 `（+1.65%）`、`（+3.05%）`
+  等字面百分号 → 抛 `TypeError: not enough arguments for format string`。
+- 与前几代的差别：前七代都发生在「生成 HTML/JSON 的脚本」里，本期是**写运行日志的脚本**，
+  说明该缺陷与「哪个脚本」无关，只与「是否用 `%` 格式化中文长文案」有关。
+- 修法：改用 f-string 三引号长串、`%s` 换 `{NOW}`。**纪律复述**：中文长文案一律 f-string/format，
+  `%` 只留给纯数字短串；若确需 `%` 格式化，先 `grep -c '%'` 数一遍字面百分号。

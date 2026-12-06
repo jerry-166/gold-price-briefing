@@ -57,5 +57,37 @@
     "email_sent": false,
     "git_pushed": true
   },
-  "notes": "延迟 582 分钟 > 360，按 BUG-003 建议 ⑬ 在 _meta.updated 与邮件头部显式标注「延迟交付＋真实生成时点」，updateTime 仍固定 09:00。危害分级：周日全市场休市、全天无行情，延迟危害为 0（非交易日条款，第四次生效）。12-05（周六）三条线（早报/午后巡检/晚间巡检）全部零产出，logs 目录无 2026-12-05-* 文件。outbox 底稿命名带任务类型，符合 BUG-029。"
+  "notes": "延迟 582 分钟 > 360，按 BUG-003 建议 ⑬ 在 _meta.updated 与邮件头部显式标注「延迟交付＋真实生成时点」，updateTime 仍固定 09:00。危害分级：周日全市场休市、全天无行情，延迟危害为 0（非交易日条款，第四次生效）。12-05（周六）三条线（早报/午后巡检/晚间巡检）全部零产出，logs 目录无 2026-12-05-* 文件。outbox 底稿命名带任务类型，符合 BUG-029。",
+  "buglog_verification": {
+    "2026-09-08-briefing-scheduler-missed-days.md": {
+      "bytes": 82234,
+      "sha1": "cde40e555d41ae65500f952dcc1b430b89e7aaa8",
+      "date_hits": 1
+    },
+    "2026-09-14-inspection-email-connector-down.md": {
+      "bytes": 64660,
+      "sha1": "ad6e2110f0674d3fbde153fe9199adaa0e9109d3",
+      "date_hits": 2
+    },
+    "2026-09-25-inspection-scheduler-silent-miss.md": {
+      "bytes": 63702,
+      "sha1": "efdaa6d01c209a5eec4b407860c78e7fb3379a24",
+      "date_hits": 1
+    },
+    "2026-09-26-buglog-hook-misfire.md": {
+      "bytes": 69438,
+      "sha1": "c75bd94c418a7ad8ab46f2507581260ec1565d8f",
+      "date_hits": 2
+    },
+    "2026-11-20-percent-literal-in-format-string.md": {
+      "bytes": 3760,
+      "sha1": "68fe0fed7e675c88856cb7320907ed97420e4a52",
+      "date_hits": 1
+    },
+    "index.md": {
+      "bytes": 110983,
+      "sha1": "1ce157f601b2146e72a2f994af36c52fc9d2c8a2",
+      "header": "Open: 21 | Fixed: 19 | Total: 40"
+    }
+  }
 }

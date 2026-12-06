@@ -291,3 +291,19 @@ reported_at: 2026-09-14T22:05:00
   `%%` 计数 0、`width:100%` 计数 0）。未做全文回读（仅 snippet 比对），BUG-032 维持 open。
 - **不构成修复证据**：本 bug 历史上「连续三日正常后第 4 日复发」已发生多次，
   单日恢复无判定力。severity 维持 major。
+
+## 2026-12-06（周日）
+
+- **第 10 次复发**，形态回到「工具未注册」：`connector-status` 明示 **qq-mail unavailable**；
+  ToolSearch 用**精确名** `mcp__qq-mail__SendMessage` 检索 → **回落为 agent-mail**
+  （返回的是 `mcp__agent-mail__SendMessage` 的 schema），说明 qq-mail 的 MCP 工具本轮根本没进会话索引。
+- 本次新增一条**低成本只读探针**，可替代「发一封才会知道」的试错：
+  直接调 `mcp__agent-mail__GetMe`，返回
+  `Agent 邮箱尚未开通。请引导用户在上方开通面板中完成开通…当前请勿重试。` ＋
+  `_agentmail_meta.status = not_bound`。**该探针零副作用、一次调用即定性**，建议固化进无人值守流程：
+  先 GetMe 判 agent-mail 是否可用，再决定要不要构造完整 HTML 去发（本期正因此省下一次大 payload 的无效调用）。
+- 处置：`email_sent: false`、`status: partial`，**不写「已发送」**；HTML 底稿落
+  `.workbuddy/outbox/mail-2026-12-06-morning_briefing.html`（10 818 字符／65 行／maxline 468，
+  `%%` 计数 0、`width:100%` 计数 0）待人工补发。
+- 复发序列（近段）：11-19 挂 → 11-20 挂 → 11-21～11-27 正常 → 12-01 正常 →
+  12-03 挂 → 12-04 正常 → **12-06 挂**。「隔日可用」的间歇特征继续成立，仍不构成修复证据。
