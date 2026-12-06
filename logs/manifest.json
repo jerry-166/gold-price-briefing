@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2026-12-06",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "周日早报延迟 582 分钟（全市场休市、危害 0）：价格沿用 12-04 收盘，hero 818.1、AU9999 806.3；JSON/manifest/git 成功，邮件双通道全挂（email_sent=false，底稿已落 outbox）。"
+    },
+    {
       "date": "2026-12-04",
       "type": "inspection_noon",
       "status": "partial",
