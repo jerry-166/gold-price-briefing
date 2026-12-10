@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2026-12-10",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "12-10 早报（延迟约 72 分钟）：加息落地后 V 反转的涨幅今晨全吐回，伦敦金 3759.7（-1.90%）、积存金 810.5（-1.94%）、AU9999 808.1、中间价 6.7053；JSON/manifest/git 成功，邮件双通道均挂，底稿待补发。12-07~12-09 三期连续缺跑已记录。"
+    },
+    {
       "date": "2026-12-06",
       "type": "morning_briefing",
       "status": "partial",
