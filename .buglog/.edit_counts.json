@@ -8,7 +8,7 @@
     "D:\\workspace\\每日金价资讯\\logs\\manifest.json": 84,
     "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\automations\\automation-1784188108172\\memory.md": 39,
     "D:\\workspace\\每日金价资讯\\logs\\2026-09-11-inspection_pm.json": 1,
-    "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\automations\\automation-1784188114610\\memory.md": 47,
+    "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\automations\\automation-1784188114610\\memory.md": 48,
     "D:\\workspace\\每日金价资讯\\daily\\2026-09-11.json": 1,
     "D:\\workspace\\每日金价资讯\\logs\\2026-09-11-morning_briefing.json": 1,
     "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\2026-09-11.md": 1,
@@ -180,7 +180,7 @@
     "D:\\workspace\\每日金价资讯\\.workbuddy\\outbox\\2026-10-20-morning-briefing.html": 1,
     "D:\\workspace\\每日金价资讯\\scripts\\log_2026-10-20.py": 1,
     "D:/workspace/每日金价资讯/logs/2026-10-20-inspection_noon.json": 1,
-    "D:/workspace/每日金价资讯/.workbuddy/memory/automations/automation-1784188108172/memory.md": 1,
+    "D:/workspace/每日金价资讯/.workbuddy/memory/automations/automation-1784188108172/memory.md": 2,
     "D:\\workspace\\每日金价资讯\\scripts\\gen_20261021.py": 2,
     "D:\\workspace\\每日金价资讯\\scripts\\selfcheck_20261021.py": 2,
     "D:\\workspace\\每日金价资讯\\.workbuddy\\outbox\\2026-10-21-morning.html": 1,
@@ -488,7 +488,13 @@
     "D:\\workspace\\每日金价资讯\\scripts\\log_20261211.py": 1,
     "D:\\workspace\\每日金价资讯\\scripts\\buglog_20261211.py": 2,
     "D:\\workspace\\每日金价资讯\\scripts\\buglog_fix_20261211.py": 1,
-    "D:\\workspace\\每日金价资讯\\scripts\\mem_20261211.py": 1
+    "D:\\workspace\\每日金价资讯\\scripts\\mem_20261211.py": 1,
+    "D:/workspace/每日金价资讯/logs/2026-12-11-inspection_noon.json": 1,
+    "D:\\workspace\\每日金价资讯\\.workbuddy\\build_pm_20261211.py": 1,
+    "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\2026-12-11.md": 1,
+    "D:\\workspace\\每日金价资讯\\scripts\\build_20261212.py": 3,
+    "D:\\workspace\\每日金价资讯\\scripts\\mail_20261212.py": 1,
+    "D:\\workspace\\每日金价资讯\\scripts\\log_20261212.py": 1
   },
   "triggered_files": {
     "__cross_file__": true,
@@ -624,6 +630,8 @@
     "D:\\workspace\\每日金价资讯\\scripts\\buglog_20261206.py": true,
     "D:\\workspace\\每日金价资讯\\scripts\\build_20261210.py": true,
     "D:\\workspace\\每日金价资讯\\scripts\\build_20261211.py": true,
-    "D:\\workspace\\每日金价资讯\\scripts\\buglog_20261211.py": true
+    "D:\\workspace\\每日金价资讯\\scripts\\buglog_20261211.py": true,
+    "D:/workspace/每日金价资讯/.workbuddy/memory/automations/automation-1784188108172/memory.md": true,
+    "D:\\workspace\\每日金价资讯\\scripts\\build_20261212.py": true
   }
 }
