@@ -75,8 +75,43 @@
     "last_time": "2026-12-04T14:03:36.456Z"
   },
   "DeferExecuteTool: Tool 'send_automation_result' is not an available deferred tool in this run": {
-    "count": 1,
+    "count": 2,
     "last_error": "Tool 'send_automation_result' is not an available deferred tool in this run",
-    "last_time": "2026-12-15T03:39:55.282Z"
+    "last_time": "2026-12-18T14:23:07.220Z"
+  },
+  "DeferExecuteTool: Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run": {
+    "count": 1,
+    "last_error": "Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:19:28.324Z"
+  },
+  "DeferExecuteTool: Tool 'mcp__plugin_qq-mail_qq-mail__GetMe' is not an available deferred tool in t": {
+    "count": 1,
+    "last_error": "Tool 'mcp__plugin_qq-mail_qq-mail__GetMe' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:19:46.493Z"
+  },
+  "DeferExecuteTool: Tool 'mcp__qqmail__GetMe' is not an available deferred tool in this run": {
+    "count": 1,
+    "last_error": "Tool 'mcp__qqmail__GetMe' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:19:46.947Z"
+  },
+  "DeferExecuteTool: Tool 'mcp__plugin_qqmail_qqmail__GetMe' is not an available deferred tool in thi": {
+    "count": 1,
+    "last_error": "Tool 'mcp__plugin_qqmail_qqmail__GetMe' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:19:47.506Z"
+  },
+  "DeferExecuteTool: Tool 'workbuddy_request_mcp_connection' is not an available deferred tool in thi": {
+    "count": 1,
+    "last_error": "Tool 'workbuddy_request_mcp_connection' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:20:04.320Z"
+  },
+  "DeferExecuteTool: Tool 'mcp__agent-mail__GetMe' is not an available deferred tool in this run": {
+    "count": 1,
+    "last_error": "Tool 'mcp__agent-mail__GetMe' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:20:07.651Z"
+  },
+  "DeferExecuteTool: Tool 'present_files' is not an available deferred tool in this run": {
+    "count": 1,
+    "last_error": "Tool 'present_files' is not an available deferred tool in this run",
+    "last_time": "2026-12-18T14:23:17.873Z"
   }
 }
