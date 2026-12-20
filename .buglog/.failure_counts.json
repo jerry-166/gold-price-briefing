@@ -35,9 +35,9 @@
     "last_time": "2026-10-01T02:55:42.072Z"
   },
   "Edit: String to replace not found in file. 当前文件内容与 old_string 不一致，请先 Read 最新内容再 Edit.\n": {
-    "count": 13,
-    "last_error": "String to replace not found in file. 当前文件内容与 old_string 不一致，请先 Read 最新内容再 Edit.\nString: \" 日期串出现 4 次）落在 logs/2026-11-17-morning_briefing.json 的 `buglog_verification`；计数维持 Open 12 / Fixed 13 / Total 25。\"",
-    "last_time": "2026-11-18T02:31:43.645Z"
+    "count": 14,
+    "last_error": "String to replace not found in file. 当前文件内容与 old_string 不一致，请先 Read 最新内容再 Edit.\nString: \"- 数据取法：`https://www.sge.com.cn/graph/Dailyhq?instid=Au99.99`（[date,open,close,low,high]）为官方首选；新浪 `GlobalFuturesService.getGlobalFuturesDailyKLine?symbol=XAU` 可补伦敦金历史收盘。\"",
+    "last_time": "2026-12-20T03:21:32.510Z"
   },
   "Write: File has not been read yet: D:\\workspace\\每日金价资讯\\logs\\N-N-N-morning_briefing": {
     "count": 1,
@@ -80,9 +80,9 @@
     "last_time": "2026-12-18T14:23:07.220Z"
   },
   "DeferExecuteTool: Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run": {
-    "count": 1,
+    "count": 2,
     "last_error": "Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run",
-    "last_time": "2026-12-18T14:19:28.324Z"
+    "last_time": "2026-12-20T03:18:38.877Z"
   },
   "DeferExecuteTool: Tool 'mcp__plugin_qq-mail_qq-mail__GetMe' is not an available deferred tool in t": {
     "count": 1,

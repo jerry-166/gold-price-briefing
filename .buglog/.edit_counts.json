@@ -3,7 +3,7 @@
     "D:\\workspace\\每日金价资讯\\manifest.json": 27,
     "D:\\workspace\\每日金价资讯\\logs\\2026-09-10-morning_briefing.json": 1,
     "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\2026-09-10.md": 1,
-    "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\automations\\automation-1784188098041\\memory.md": 43,
+    "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\automations\\automation-1784188098041\\memory.md": 44,
     "D:\\workspace\\每日金价资讯\\logs\\2026-09-10-inspection_pm.json": 1,
     "D:\\workspace\\每日金价资讯\\logs\\manifest.json": 85,
     "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\automations\\automation-1784188108172\\memory.md": 41,
@@ -512,7 +512,13 @@
     "D:\\workspace\\每日金价资讯\\scripts\\log_20261218.py": 2,
     "D:\\workspace\\每日金价资讯\\scripts\\buglog_20261218.py": 1,
     "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\2026-12-18.md": 1,
-    "D:\\workspace\\每日金价资讯\\.workbuddy\\tmp\\mem_append_20261218.md": 1
+    "D:\\workspace\\每日金价资讯\\.workbuddy\\tmp\\mem_append_20261218.md": 1,
+    "D:\\workspace\\每日金价资讯\\scripts\\build_20261220.py": 4,
+    "D:\\workspace\\每日金价资讯\\scripts\\manifest_20261220.py": 1,
+    "D:\\workspace\\每日金价资讯\\scripts\\mail_20261220.py": 2,
+    "D:\\workspace\\每日金价资讯\\scripts\\log_20261220.py": 1,
+    "D:\\workspace\\每日金价资讯\\scripts\\buglog_20261220.py": 1,
+    "D:\\workspace\\每日金价资讯\\.workbuddy\\memory\\2026-12-20.md": 1
   },
   "triggered_files": {
     "__cross_file__": true,
@@ -654,6 +660,8 @@
     "D:\\workspace\\每日金价资讯\\logs\\2026-12-15-inspection_noon.json": true,
     "D:\\workspace\\每日金价资讯\\scripts\\build_20261218.py": true,
     "D:\\workspace\\每日金价资讯\\scripts\\mail_20261218.py": true,
-    "D:\\workspace\\每日金价资讯\\scripts\\log_20261218.py": true
+    "D:\\workspace\\每日金价资讯\\scripts\\log_20261218.py": true,
+    "D:\\workspace\\每日金价资讯\\scripts\\build_20261220.py": true,
+    "D:\\workspace\\每日金价资讯\\scripts\\mail_20261220.py": true
   }
 }
