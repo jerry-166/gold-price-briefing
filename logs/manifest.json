@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2026-12-20",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "周日休市早报（延迟约 127 分钟，<360 不标延迟）：沿用 12-18 收盘 3658.02（-0.99%、周线 -1.92%）、hero 788.7（-1.03%）、AU9999 夜盘 792.0、中间价 6.7060，已回填 12-18 快照 3639.23→收盘 3658.02；JSON/manifest/git 成功，邮件 qq-mail auth-required、agent-mail 未开通 → 底稿落 outbox（BUG-006 第 13 次）"
+    },
+    {
       "date": "2026-12-18",
       "type": "morning_briefing",
       "status": "partial",
