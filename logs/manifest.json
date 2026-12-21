@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2026-12-21",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "周一早报（延迟约 123 分钟，<360 不标延迟）：伦敦金早盘冲高 3689.74 后倒跌回 3648.60（-0.26%）、hero 786.9（-0.22%）、AU9999 788.0（-0.61%）、中间价 6.7083（调贬 23 基点）；JSON/manifest/git 成功，邮件 qq-mail auth-required、agent-mail 未开通 → 底稿落 outbox（BUG-006 第 14 次）"
+    },
+    {
       "date": "2026-12-20",
       "type": "morning_briefing",
       "status": "partial",
