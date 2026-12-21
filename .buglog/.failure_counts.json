@@ -80,9 +80,9 @@
     "last_time": "2026-12-18T14:23:07.220Z"
   },
   "DeferExecuteTool: Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run": {
-    "count": 2,
+    "count": 3,
     "last_error": "Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run",
-    "last_time": "2026-12-20T03:18:38.877Z"
+    "last_time": "2026-12-21T03:10:20.222Z"
   },
   "DeferExecuteTool: Tool 'mcp__plugin_qq-mail_qq-mail__GetMe' is not an available deferred tool in t": {
     "count": 1,

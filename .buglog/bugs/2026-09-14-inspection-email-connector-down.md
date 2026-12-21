@@ -315,3 +315,12 @@ reported_at: 2026-09-14T22:05:00
   `skip_confirmation: true` 直发返回 `queued: true`，未进入确认链路。
 - 投递凭据：`ListMessages(dir=sent)` 回读首条 `created_at` = `2026-12-11T12:17:54Z`（20:17:54 CST）。
 - 按本 bug 历史（曾连续三日正常后第 4 日复发），本次成功**不升级、不判定修复**，观察继续。
+
+## 12-21（周一）：第 14 次复发（auth-required＋索引未装载形态）
+
+- `connector-status` 显示 qq-mail `auth-required`；ToolSearch 精确名 `mcp__qq-mail__GetMe/SendMessage/ListMessages`
+  只返回 agent-mail 三工具；`DeferExecuteTool mcp__qq-mail__GetMe` 报 `not an available deferred tool in this run`；
+  agent-mail `GetMe` 返回 `not_bound`（邮箱尚未开通）→ 双通道同时失效。
+- `email_sent: false`、status partial，HTML 底稿 `.workbuddy/outbox/mail-2026-12-21-morning_briefing.html`
+  （11 800 字符/64 行/maxline 478）落 outbox 待人工补发。
+- 不构成修复证据；按规范未在两通道间反复试探（各 1 次即止）。
