@@ -324,3 +324,11 @@ reported_at: 2026-09-14T22:05:00
 - `email_sent: false`、status partial，HTML 底稿 `.workbuddy/outbox/mail-2026-12-21-morning_briefing.html`
   （11 800 字符/64 行/maxline 478）落 outbox 待人工补发。
 - 不构成修复证据；按规范未在两通道间反复试探（各 1 次即止）。
+
+## 12-22（周二）：第 15 次复发（auth-required＋索引未装载形态）
+
+- `connector-status` 显示 qq-mail `auth-required`；ToolSearch 精确名 `mcp__qq-mail__GetMe/SendMessage/ListMessages`
+  只返回 agent-mail 三工具；`mcp__agent-mail__GetMe` 返回 `not_bound`（邮箱尚未开通）→ 双通道同时失效。
+- `email_sent: false`、status partial，HTML 底稿 `.workbuddy/outbox/mail-2026-12-22-morning_briefing.html`
+  （12 551 字符/66 行/maxline 471）落 outbox 待人工补发。
+- 不构成修复证据；按规范未在两通道间反复试探（各 1 次即止）。
