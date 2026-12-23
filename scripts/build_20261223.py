@@ -3,6 +3,7 @@
 周三正常开盘：伦敦金/AU9999/中间价全部为 12-23 实时或当日值；
 图表常规日更：丢 11-23、补 12-23；并把 12-22 的盘中快照 3613.94 按纽约收盘回填为 3599.32。"""
 import json, os, re
+from decimal import Decimal, ROUND_HALF_UP
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREV = json.load(open(os.path.join(BASE, "daily", "2026-12-22.json"), encoding="utf-8"))
@@ -70,6 +71,10 @@ SHFE22 = 778.32
 DATE = "2026-12-23"
 NOW = os.environ.get("NOW", "2026-12-23 09:24")
 assert NOW.startswith("2026-12-23 ")
+
+
+def f1(v):
+    return str(Decimal(str(round(v, 2))).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
 
 
 def cny(usd, r=None):
@@ -274,7 +279,7 @@ brief = {
     "prices": [
         {
             "label": "招行积存金买入价",
-            "value": f"{HERO:.1f}",
+            "value": f1(HERO),
             "unit": "¥/克",
             "change": round(HERO_CHG, 2),
             "hero": True,
@@ -287,7 +292,7 @@ brief = {
         },
         {
             "label": "上海金 AU9999",
-            "value": f"{AU:.1f}",
+            "value": f1(AU),
             "unit": "¥/克",
             "change": round(AU_CHG, 2),
             "source": (
@@ -314,7 +319,7 @@ brief = {
         },
         {
             "label": "伦敦金 XAUUSD",
-            "value": f"{XAU:.1f}",
+            "value": f1(XAU),
             "unit": "$/盎司",
             "change": round(XAU_CHG, 2),
             "source": (
