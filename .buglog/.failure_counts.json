@@ -80,9 +80,9 @@
     "last_time": "2026-12-18T14:23:07.220Z"
   },
   "DeferExecuteTool: Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run": {
-    "count": 3,
+    "count": 4,
     "last_error": "Tool 'mcp__qq-mail__GetMe' is not an available deferred tool in this run",
-    "last_time": "2026-12-21T03:10:20.222Z"
+    "last_time": "2026-12-23T01:24:35.518Z"
   },
   "DeferExecuteTool: Tool 'mcp__plugin_qq-mail_qq-mail__GetMe' is not an available deferred tool in t": {
     "count": 1,
@@ -113,5 +113,10 @@
     "count": 1,
     "last_error": "Tool 'present_files' is not an available deferred tool in this run",
     "last_time": "2026-12-18T14:23:17.873Z"
+  },
+  "WebSearch: Error: Invalid parameters provided. Reason: The 'task' parameter cannot be empty": {
+    "count": 1,
+    "last_error": "Error: Invalid parameters provided. Reason: The 'task' parameter cannot be empty for mode=deep.",
+    "last_time": "2026-12-23T01:20:41.226Z"
   }
 }

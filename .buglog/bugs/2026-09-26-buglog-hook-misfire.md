@@ -331,3 +331,10 @@ related_bugs: []
 - 附带误报：`scripts/build_20261222.py`、`scripts/mail_20261222.py`、`scripts/log_20261222.py` 的多次 Edit 被弱提示为
   「在修 bug」——实为自检返工（AU_OVER 8.9、X21_HERO_GAP 6.5、图表/events 下标、邮件单位、日志笔误、耗时分段），属正常开发。
 - 本期工具调用失败：1 次（ToolSearch 精确名 qq-mail 返回 agent-mail；agent-mail GetMe not_bound，即 BUG-006 本身）；零用户纠正。
+
+## 2026-12-23（周三）：又一期命中（自 9/26 起连续）
+
+- hook 再次把自动化提示词全文透传成「用户报告的 bug」→ 判误判、未按字面建档。
+- 附带误报：`scripts/build_20261223.py`、`scripts/mail_20261223.py`、`scripts/log_20261223.py` 的多次 Edit 被弱提示为
+  「在修 bug」——实为自检返工（在岸汇率字段位、y(3568) 期望值、AU 四舍五入、邮件 trigger 断言、日志文案笔误），属正常开发。
+- 本期工具调用失败：1 次（ToolSearch 精确名 qq-mail 未返回 + DeferExecuteTool not available，即 BUG-006 本身）；零用户纠正。
