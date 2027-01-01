@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2027-01-01",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "元旦休市早报（延迟约 64 分钟）：全市场休市，沿用 12-31 收盘——伦敦金 3577.03（+1.44%）、hero 770.4（+1.42%）、AU9999 768.4（+0.37%）、中间价 6.6988；12-31 快照 3534.74 按收盘 3577.03 回填；JSON/manifest/git 成功（含补提交 12-31 日志），邮件 qq-mail auth-required、agent-mail not_bound → 底稿落 outbox（BUG-006 第 18 次）"
+    },
+    {
       "date": "2026-12-31",
       "type": "morning_briefing",
       "status": "partial",
