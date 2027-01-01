@@ -69,7 +69,7 @@ DXY = 107.441       # 12-31 纽约尾盘（+0.41%）
 SNAP_1231 = 3534.74  # 12-31 早报 10:25 快照
 
 DATE = "2027-01-01"
-NOW = os.environ.get("NOW", "2027-01-01 10:14")
+NOW = os.environ.get("NOW", "2027-01-01 10:13")
 assert NOW.startswith("2027-01-01 ")
 
 
