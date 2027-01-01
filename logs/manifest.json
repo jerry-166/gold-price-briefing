@@ -1,6 +1,12 @@
 {
   "logs": [
     {
+      "date": "2026-12-31",
+      "type": "morning_briefing",
+      "status": "partial",
+      "summary": "周四收官日早报（延迟约 85 分钟）：跨期补跑，12-23 后 12-24/25/28/29/30 连续 5 个交易日缺跑；伦敦金 10:25 报 3534.74（+0.24%）、hero 761.3（+0.22%）、AU9999 761.0（-0.60%）、中间价 6.6988（调升 10 基点）；12-23 快照 3601.47 已按收盘 3624.21 回填；JSON/manifest/git 成功，邮件 qq-mail auth-required、agent-mail not_bound → 底稿落 outbox（BUG-006 第 17 次）"
+    },
+    {
       "date": "2026-12-23",
       "type": "morning_briefing",
       "status": "partial",
