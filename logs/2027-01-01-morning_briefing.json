@@ -49,7 +49,7 @@
       "name": "Git推送",
       "status": "success",
       "duration_ms": 35000,
-      "result": "已提交并推送 e6a35d5（每日早报 2027-01-01：daily+manifest+build/manifest 脚本）与 a4eee20（日志：早报 2026-12-31 补提交：上期收尾漏提交的 logs 文件、logs/manifest、log/mail 脚本），走 443 备用通道，ls-remote 与本地 HEAD 一致（a4eee20）",
+      "result": "已提交并推送 e6a35d5（每日早报 2027-01-01：daily+manifest+build/manifest 脚本）、a4eee20（日志：早报 2026-12-31 补提交，上期收尾漏提交的 logs 文件、logs/manifest、log/mail 脚本）、3dc9075（修正 _meta.updated 10:16→10:13 实测）、92da1e6（日志：早报 2027-01-01），均走 443 备用通道，ls-remote 与本地 HEAD 一致",
       "source": "git push git@ssh.github.com:jerry-166/gold-price-briefing.git master"
     },
     {

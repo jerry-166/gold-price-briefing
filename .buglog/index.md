@@ -711,3 +711,17 @@ Open: 24 | Fixed: 19 | Total: 43
 - 无新增 bug 编号：邮件 auth-required＋工具未装载 / 巡检线静默 / hook 误判均为 BUG-006、BUG-012、BUG-013 复发；计数维持 Open 24 / Fixed 19 / Total 43
 - 幂等守卫：`## 2026-12-23（周三）` 已存在即整体 SKIP
 - 逐文件 grep -c 2026-12-23：见脚本输出（BUG-006、BUG-013 两个 bug 文件已同步追加 12-23 条目）
+
+## 2027-01-01（周五）观察更新
+
+| ID | 本期结论 |
+|---|---|
+| BUG-006 | 第 18 次复发（auth-required＋工具未装载形态）：connector-status qq-mail 为 auth-required；ToolSearch 精确名（mcp__qq-mail__GetMe/SendMessage/ListMessages）只返回 agent-mail；DeferExecuteTool mcp__qq-mail__GetMe 报 not an available deferred tool；agent-mail GetMe 返回 not_bound（邮箱未开通）。email_sent:false、status partial，底稿 .workbuddy/outbox/mail-2027-01-01-morning_briefing.html（12 740 字符/66 行/maxline 495）待人工补发。按规范未反复试探 |
+| BUG-012 | 维持 open（已升级状态）：巡检两线最近产出仍为 2026-12-15，12-16 至 12-31 连续 12 个交易日零产出；早报线 12-31 正常产出、2027-01-01 为元旦休市日。元旦 1-1 至 1-3 休市，1-4 复市后继续观察 |
+| BUG-013 | 维持 open：hook 再次把整段自动化任务提示词当 bug 报告 → 判误判、未按字面建档；附带「同文件编辑≥2 次」弱提示（build/mail/log 脚本自检返工、断言期望值修正）忽略 |
+| BUG-037／039／040／041／042／043 | 维持 open，本期通过：advice 179 字（≤200）、pairs 10 组复算全过、同一 USD 区间以 pair() 单一生成并全字段复用、5 个价位区间在全部字段仅一种 ¥ 写法（独立复核脚本验证）；折算差（3.45 元/克、9.4 美元＝2.0 元/克、42.29 美元＝9.1 元/克、0.02 个百分点）逐条 assert；邮件无 HH:MM 掩码（生成于实测 10:13） |
+
+### 本期流程发现（无新编号，待观察）
+
+- **上一期（12-31）收尾漏提交**：logs/2026-12-31-morning_briefing.json、logs/manifest.json 的 12-31 记录、scripts/log_20261231.py、scripts/mail_20261231.py 在 12-31 会话结束时仍未提交（git log 只有 daily 提交 d5e56e4），属 BUG-014「会话被中断后半成品残留」同源：步骤 7 的「日志提交 + 推送」已落盘但未 commit/push。本期已补提交 a4eee20。处置建议：收尾固定动作加一条「git status --short 必须只剩 .buglog 计数器与 outbox」，并把 logs 提交作为独立验证项（比对 git log --oneline -1 -- logs/ 的日期＝当日）。
+- **休市日（元旦）写法已跑通**：四价与涨跌幅整体沿用 12-31 收盘，hero/prices/chart 六处写明「沿用」；12-31 早报 10:25 快照 3534.74（hero 761.3）按收盘 3577.03 回填，图表 12-31 点改值、01-01 补同值点，events 索引 -1、30 条逐条日期对齐。
